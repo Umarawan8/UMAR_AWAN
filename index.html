@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umer Awan | Professional Copywriter</title>
+    <link rel="shortcut icon" href="images/ChatGPT Image Sep 4, 2025, 12_24_02 PM.png" type="image/x-icon">
+ <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/simplex-noise/2.4.0/simplex-noise.min.js"></script>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div id="canvas-container"></div>
+
+    <!-- Floating Sidebar Navigation -->
+    <aside class="sidebar">
+        <!-- <a href="#" class="logo">U<span>A</span></a> -->
+
+        <nav class="navbar">
+            <a href=""  class="active"><img src="images/ChatGPT Image Sep 4, 2025, 12_24_02 PM.png" alt=""></a>
+            <a href="#home" class="active"><i class='bx bx-home'></i></a>
+            <a href="#about"><i class='bx bx-user'></i></a>
+            <a href="#services"><i class='bx bx-briefcase'></i></a>
+            <a href="#portfolio"><i class='bx bx-book'></i></a>
+            <a href="#testimonial"><i class='bx bx-message'></i></a>
+            <a href="#contact"><i class='bx bx-envelope'></i></a>
+        </nav>
+
+        <div class="nav-right">
+            <!-- <div class="bx bx-moon" id="darkMode-icon"></div> -->
+            <a href="#contact" class="hire-btn">Hire Me</a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h3>Welcome to My World of Words</h3>
+                <h1>Umer Awan</h1>
+                <p>I'm a professional copywriter specializing in creating compelling content that drives engagement, conversions, and brand loyalty. With a passion for storytelling and a data-driven approach, I help brands connect with their audience.</p>
+                
+                <div class="btn-group">
+                    <a href="#portfolio" class="btn">View Portfolio</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Get to know me better - my journey, skills, and passion for creating compelling copy</p>
+            </div>
+
+            <div class="about-container">
+                <!-- Profile Card -->
+                <div class="profile-card" id="profileCard">
+                    <button class="details-btn" id="detailsBtn">
+                        <i class="fas fa-info-circle"></i> View Details
+                    </button>
+                    <!-- <div class="logo">Creative<span>Copy</span></div> -->
+                    <div class="tag">Available</div>
+                    <img src="images/WhatsApp Image 2025-08-31 at 3.59.49 PM.jpeg" alt="Umar Awan" class="profile-image">
+                    <canvas class="pixel-canvas" id="pixelCanvas"></canvas>
+                    <div class="pixel-effect"></div>
+                    
+                    <div class="card-content">
+                        <h2 class="name">Umer Awan</h2>
+                        <p class="title">Copywriting Specialist</p>
+                        
+                        <div class="stats">
+                            <div class="stat">
+                                <span class="stat-number">247</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">103</span>
+                                <span class="stat-label">Clients</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">12</span>
+                                <span class="stat-label">Years</span>
+                            </div>
+                        </div>
+                        
+                        <p class="description">Crafting compelling narratives that drive engagement and conversion for brands worldwide.</p>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                        
+                        <button class="contact-btn">Hire Me</button>
+                    </div>
+                    
+                    <div class="skills-panel" id="skillsPanel">
+                        <button class="close-btn" id="closeBtn">
+                            <i class="fas fa-times"></i>
+                        </button>
+                        <h2 class="name">Umer Awan</h2>
+                        <p class="title">Copywriting Specialist</p>
+                        
+                        <h3>Skills & Expertise</h3>
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>SEO Copywriting</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Email Marketing</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="90%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Social Media Content</span>
+                                <span>88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="88%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="skill-item">
+                            <div class="skill-name">
+                                <span>Brand Storytelling</span>
+                                <span>93%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="93%"></div>
+                            </div>
+                        </div>
+                        
+                        <h3>Services Offered</h3>
+                        <ul class="service-list">
+                            <li>Website Copywriting & Optimization</li>
+                            <li>Email Marketing Campaigns</li>
+                            <li>Social Media Content Strategy</li>
+                            <li>Blog Content & Article Writing</li>
+                            <li>Brand Voice Development</li>
+                            <li>Product Descriptions & Sales Copy</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h2>Crafting Words That Convert</h2>
+                    <p>With over 7 years of experience in the copywriting industry, I've developed a unique approach that combines creative storytelling with data-driven strategies to deliver content that resonates with audiences and drives results.</p>
+                    
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class='bx bx-user'></i>
+                            <div>
+                                <span>Name</span>
+                                <strong>Umer Awan</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class='bx bx-phone'></i>
+                            <div>
+                                <span>Phone</span>
+                                <strong>+123 456 7890</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class='bx bx-envelope'></i>
+                            <div>
+                                <span>Email</span>
+                                <strong>hello@umerawan.com</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class='bx bx-map'></i>
+                            <div>
+                                <span>Location</span>
+                                <strong>New York, USA</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>My expertise spans across various industries including technology, healthcare, finance, and e-commerce. I'm dedicated to helping businesses communicate their value proposition effectively and build lasting relationships with their customers.</p>
+                    
+                    <a href="#" class="btn">Download CV</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services" id="services">
+            <div class="section-header">
+                <h2>My Services</h2>
+                <p>I offer a comprehensive range of copywriting services designed to help your business connect with your audience and achieve your marketing goals</p>
+            </div>
+
+            <div class="services-container">
+                <div class="service-box">
+                    <i class='bx bx-edit-alt'></i>
+                    <h3>Website Copywriting</h3>
+                    <p>Engaging and persuasive website content that converts visitors into customers and tells your brand story effectively.</p>
+                    <a href="#" class="service-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-box">
+                    <i class='bx bx-envelope'></i>
+                    <h3>Email Marketing</h3>
+                    <p>Compelling email campaigns that nurture leads, build relationships, and drive conversions with persuasive copy.</p>
+                    <a href="#" class="service-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-box">
+                    <i class='bx bx-line-chart'></i>
+                    <h3>SEO Content</h3>
+                    <p>Search-optimized content that ranks well on Google, attracts qualified traffic, and establishes your authority.</p>
+                    <a href="#" class="service-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-box">
+                    <i class='bx bx-book'></i>
+                    <h3>Brand Storytelling</h3>
+                    <p>Captivating brand narratives that emotionally connect with your audience and differentiate your business.</p>
+                    <a href="#" class="service-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-box">
+                    <i class='bx bx-news'></i>
+                    <h3>Blog Writing</h3>
+                    <p>Informative and engaging blog posts that provide value to your audience and position you as an industry expert.</p>
+                    <a href="#" class="service-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="service-box">
+                    <i class='bx bx-bullseye'></i>
+                    <h3>Ad Copy</h3>
+                    <p>Attention-grabbing ad copy that stops scrolls, generates clicks, and delivers a strong return on ad spend.</p>
+                    <a href="#" class="service-link">Learn More <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio" id="portfolio">
+            <div class="section-header">
+                <h2>My Portfolio</h2>
+                <p>Explore my latest projects and see how I've helped businesses across various industries achieve their goals through powerful copywriting</p>
+            </div>
+
+            <div class="portfolio-container">
+                <div class="portfolio-box">
+                    <img src="images/project (1).png" alt="E-commerce Project">
+                    <div class="portfolio-layer">
+                        <h4>E-commerce Website Copy</h4>
+                        <p>Complete website copy for a fashion e-commerce brand that increased conversions by 45%.</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box">
+                    <img src="images/project (2).png" alt="SaaS Project">
+                    <div class="portfolio-layer">
+                        <h4>SaaS Landing Page</h4>
+                        <p>Conversion-focused copy for a B2B software company that boosted sign-ups by 68%.</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box">
+                    <img src="images/project (3).png" alt="Email Campaign">
+                    <div class="portfolio-layer">
+                        <h4>Email Marketing Campaign</h4>
+                        <p>A 5-part email sequence that generated $42k in sales for a digital product launch.</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box">
+                    <img src="images/project (4).png" alt="SEO Content">
+                    <div class="portfolio-layer">
+                        <h4>SEO Blog Content</h4>
+                        <p>Articles that ranked #1 on Google and drove 15k monthly organic visitors.</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box">
+                    <img src="images/project (5).png" alt="Social Media">
+                    <div class="portfolio-layer">
+                        <h4>Social Media Campaign</h4>
+                        <p>Copy for a viral social media campaign that reached 2M+ people.</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+
+                <div class="portfolio-box">
+                    <img src="images/project (6).png" alt="Brand Storytelling">
+                    <div class="portfolio-layer">
+                        <h4>Brand Storytelling</h4>
+                        <p>Developing a cohesive brand voice and narrative for a startup.</p>
+                        <a href="#" class="btn">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="testimonial" id="testimonial">
+            <div class="section-header">
+                <h2>Client Testimonials</h2>
+                <p>Here's what my clients have to say about working with me and the results we've achieved together</p>
+            </div>
+
+            <div class="testimonial-wrapper">
+                <div class="testimonial-box">
+                    <div class="testimonial-content">
+                        <div class="testimonial-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Alex Johnson">
+                        </div>
+                        <p class="testimonial-text">"Umer transformed our website copy and the results were incredible. Our conversion rate increased by 127% within the first month. His ability to understand our audience and craft compelling messages is unmatched."</p>
+                        <h3 class="testimonial-name">Alex Johnson</h3>
+                        <span class="testimonial-role">CEO, TechSolutions Inc.</span>
+                    </div>
+                    
+                </div>
+                
+                <!-- <div class="testimonial-nav">
+                    <button><i class='bx bx-left-arrow-alt'></i></button>
+                    <button><i class='bx bx-right-arrow-alt'></i></button>
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="section-header">
+                <h2>Contact Me</h2>
+                <p>Have a project in mind or want to discuss how I can help your business? Get in touch with me today</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Let's Talk</h2>
+                    <p>I'm always interested in new opportunities and projects. Whether you need website copy, content strategy, or anything in between, I'd love to hear from you.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <i class='bx bx-phone'></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <span>+123 456 7890</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class='bx bx-envelope'></i>
+                            <div>
+                                <h4>Email</h4>
+                                <span>hello@umerawan.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class='bx bx-map'></i>
+                            <div>
+                                <h4>Location</h4>
+                                <span>New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <a href="#"><i class='bx bxl-facebook'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                        <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                        <a href="#"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#"><i class='bx bxl-behance'></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="#">
+                        <div class="input-group">
+                            <div class="input-box">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Enter your name">
+                            </div>
+                            <div class="input-box">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="Enter your email">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <div class="input-box">
+                                <label for="phone">Phone Number</label>
+                                <input type="text" id="phone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="input-box">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" placeholder="Enter subject">
+                            </div>
+                        </div>
+                        <div class="input-box">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" placeholder="Enter your message"></textarea>
+                        </div>
+                        <button type="submit" class="form-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Umer Awan</h3>
+                    <p>A professional copywriter specializing in creating compelling content that drives engagement, conversions, and brand loyalty.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#services">Services</a>
+                        <a href="#portfolio">Portfolio</a>
+                        <a href="#testimonial">Testimonials</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <div class="footer-links">
+                        <a href="#">Website Copywriting</a>
+                        <a href="#">Email Marketing</a>
+                        <a href="#">SEO Content</a>
+                        <a href="#">Brand Storytelling</a>
+                        <a href="#">Blog Writing</a>
+                        <a href="#">Ad Copy</a>
+                    </div>
+                </div>
+
+                <div class="footer-col footer-newsletter">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to my newsletter for tips and insights on copywriting and content marketing.</p>
+                    <form>
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2023 Umer Awan. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+   <script>
+        // Swirl background animation
+        function initSwirlBackground() {
+            const container = document.getElementById('canvas-container');
+            const canvas = {
+                a: document.createElement('canvas'),
+                b: document.createElement('canvas')
+            };
+            
+            canvas.b.style = `
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: -1;
+            `;
+            
+            container.appendChild(canvas.b);
+            
+            const ctx = {
+                a: canvas.a.getContext('2d'),
+                b: canvas.b.getContext('2d')
+            };
+            
+            let center = [];
+            let tick = 0;
+            const simplex = new SimplexNoise();
+            
+            const particleCount = 700;
+            const particlePropCount = 9;
+            const particlePropsLength = particleCount * particlePropCount;
+            const rangeY = 100;
+            const baseTTL = 50;
+            const rangeTTL = 150;
+            const baseSpeed = 0.1;
+            const rangeSpeed = 2;
+            const baseRadius = 1;
+            const rangeRadius = 4;
+            const baseHue = 280; // Purple hue
+            const rangeHue = 40;
+            const noiseSteps = 8;
+            const xOff = 0.00125;
+            const yOff = 0.00125;
+            const zOff = 0.0005;
+            const backgroundColor = 'hsla(260,40%,5%,1)';
+            
+            let particleProps = new Float32Array(particlePropsLength);
+            
+            function setup() {
+                resize();
+                initParticles();
+                draw();
+            }
+            
+            function initParticles() {
+                tick = 0;
+                
+                let i;
+                
+                for (i = 0; i < particlePropsLength; i += particlePropCount) {
+                    initParticle(i);
+                }
+            }
+            
+            function initParticle(i) {
+                let x, y, vx, vy, life, ttl, speed, radius, hue;
+            
+                x = rand(canvas.a.width);
+                y = center[1] + randRange(rangeY);
+                vx = 0;
+                vy = 0;
+                life = 0;
+                ttl = baseTTL + rand(rangeTTL);
+                speed = baseSpeed + rand(rangeSpeed);
+                radius = baseRadius + rand(rangeRadius);
+                hue = baseHue + rand(rangeHue);
+            
+                particleProps.set([x, y, vx, vy, life, ttl, speed, radius, hue], i);
+            }
+            
+            function drawParticles() {
+                let i;
+            
+                for (i = 0; i < particlePropsLength; i += particlePropCount) {
+                    updateParticle(i);
+                }
+            }
+            
+            function updateParticle(i) {
+                let i2=1+i, i3=2+i, i4=3+i, i5=4+i, i6=5+i, i7=6+i, i8=7+i, i9=8+i;
+                let n, x, y, vx, vy, life, ttl, speed, x2, y2, radius, hue;
+            
+                x = particleProps[i];
+                y = particleProps[i2];
+                n = simplex.noise3D(x * xOff, y * yOff, tick * zOff) * noiseSteps * Math.PI * 2;
+                vx = lerp(particleProps[i3], Math.cos(n), 0.5);
+                vy = lerp(particleProps[i4], Math.sin(n), 0.5);
+                life = particleProps[i5];
+                ttl = particleProps[i6];
+                speed = particleProps[i7];
+                x2 = x + vx * speed;
+                y2 = y + vy * speed;
+                radius = particleProps[i8];
+                hue = particleProps[i9];
+            
+                drawParticle(x, y, x2, y2, life, ttl, radius, hue);
+            
+                life++;
+            
+                particleProps[i] = x2;
+                particleProps[i2] = y2;
+                particleProps[i3] = vx;
+                particleProps[i4] = vy;
+                particleProps[i5] = life;
+            
+                (checkBounds(x, y) || life > ttl) && initParticle(i);
+            }
+            
+            function drawParticle(x, y, x2, y2, life, ttl, radius, hue) {
+                ctx.a.save();
+                ctx.a.lineCap = 'round';
+                ctx.a.lineWidth = radius;
+                ctx.a.strokeStyle = `hsla(${hue},100%,60%,${fadeInOut(life, ttl)})`;
+                ctx.a.beginPath();
+                ctx.a.moveTo(x, y);
+                ctx.a.lineTo(x2, y2);
+                ctx.a.stroke()
+                ctx.a.closePath();
+                ctx.a.restore();
+            }
+            
+            function checkBounds(x, y) {
+                return(
+                    x > canvas.a.width ||
+                    x < 0 ||
+                    y > canvas.a.height ||
+                    y < 0
+                );
+            }
+            
+            function createCanvas() {
+                canvas.a.width = window.innerWidth;
+                canvas.a.height = window.innerHeight;
+                
+                ctx.a.drawImage(canvas.b, 0, 0);
+                
+                canvas.b.width = window.innerWidth;
+                canvas.b.height = window.innerHeight;
+                
+                ctx.b.drawImage(canvas.a, 0, 0);
+                
+                center[0] = 0.5 * canvas.a.width;
+                center[1] = 0.5 * canvas.a.height;
+            }
+            
+            function resize() {
+                createCanvas();
+            }
+            
+            function renderGlow() {
+                ctx.b.save();
+                ctx.b.filter = 'blur(8px) brightness(200%)';
+                ctx.b.globalCompositeOperation = 'lighter';
+                ctx.b.drawImage(canvas.a, 0, 0);
+                ctx.b.restore();
+            
+                ctx.b.save();
+                ctx.b.filter = 'blur(4px) brightness(200%)';
+                ctx.b.globalCompositeOperation = 'lighter';
+                ctx.b.drawImage(canvas.a, 0, 0);
+                ctx.b.restore();
+            }
+            
+            function renderToScreen() {
+                ctx.b.save();
+                ctx.b.globalCompositeOperation = 'lighter';
+                ctx.b.drawImage(canvas.a, 0, 0);
+                ctx.b.restore();
+            }
+            
+            function draw() {
+                tick++;
+            
+                ctx.a.clearRect(0, 0, canvas.a.width, canvas.a.height);
+            
+                ctx.b.fillStyle = backgroundColor;
+                ctx.b.fillRect(0, 0, canvas.a.width, canvas.a.height);
+            
+                drawParticles();
+                renderGlow();
+                renderToScreen();
+            
+                window.requestAnimationFrame(draw);
+            }
+            
+            // Helper functions
+            function rand(max) {
+                return Math.random() * max;
+            }
+            
+            function randRange(range) {
+                return rand(range) - (range / 2);
+            }
+            
+            function fadeInOut(life, ttl) {
+                const halfTTL = ttl / 2;
+                return life < halfTTL ? life / halfTTL : (ttl - life) / halfTTL;
+            }
+            
+            function lerp(a, b, n) {
+                return (1 - n) * a + n * b;
+            }
+            
+            // Initialize
+            setup();
+            
+            // Handle window resize
+            window.addEventListener('resize', resize);
+        }
+        
+        // Initialize Swirl Background
+        initSwirlBackground();
+
+        // Menu icon navbar toggle
+        let menuIcon = document.querySelector('#menu-icon');
+        let navbar = document.querySelector('.navbar');
+
+        menuIcon.onclick = () => {
+            menuIcon.classList.toggle('bx-x');
+            navbar.classList.toggle('active');
+        };
+
+        // Scroll sections active link
+        let sections = document.querySelectorAll('section');
+        let navLinks = document.querySelectorAll('.navbar a');
+
+        window.onscroll = () => {
+            sections.forEach(sec => {
+                let top = window.scrollY;
+                let offset = sec.offsetTop - 150;
+                let height = sec.offsetHeight;
+                let id = sec.getAttribute('id');
+
+                if(top >= offset && top < offset + height) {
+                    navLinks.forEach(links => {
+                        links.classList.remove('active');
+                        document.querySelector('.navbar a[href*=' + id + ']').classList.add('active');
+                    });
+                };
+            });
+
+            // Remove menu icon navbar when click navbar link (scroll)
+            menuIcon.classList.remove('bx-x');
+            navbar.classList.remove('active');
+        };
+
+        // Dark/light mode toggle
+        let darkModeIcon = document.querySelector('#darkMode-icon');
+        let isDarkMode = true;
+
+        darkModeIcon.onclick = () => {
+            if (isDarkMode) {
+                document.body.classList.remove('dark-mode');
+                darkModeIcon.classList.remove('bx-moon');
+                darkModeIcon.classList.add('bx-sun');
+            } else {
+                document.body.classList.add('dark-mode');
+                darkModeIcon.classList.remove('bx-sun');
+                darkModeIcon.classList.add('bx-moon');
+            }
+            isDarkMode = !isDarkMode;
+        };
+
+        // GSAP animations
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Animate hero content
+        gsap.to('.hero-content h3', {
+            opacity: 1,
+            y: 0,
+            duration: 1,
+            delay: 0.2
+        });
+
+        gsap.to('.hero-content h1', {
+            opacity: 1,
+            y: 0,
+            duration: 1,
+            delay: 0.5
+        });
+
+        gsap.to('.hero-content p', {
+            opacity: 1,
+            y: 0,
+            duration: 1,
+            delay: 0.8
+        });
+
+        gsap.to('.btn-group', {
+            opacity: 1,
+            y: 0,
+            duration: 1,
+            delay: 1.1
+        });
+
+        // Animate about section on scroll
+        gsap.from('.about-img', {
+            scrollTrigger: {
+                trigger: '.about',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            x: -100,
+            opacity: 0,
+            duration: 1.5
+        });
+
+        gsap.from('.about-content', {
+            scrollTrigger: {
+                trigger: '.about',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            x: 100,
+            opacity: 0,
+            duration: 1.5
+        });
+
+        // Animate services on scroll
+        gsap.from('.service-box', {
+            scrollTrigger: {
+                trigger: '.services',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            y: 100,
+            opacity: 0,
+            stagger: 0.2,
+            duration: 1
+        });
+
+        // Animate portfolio on scroll
+        gsap.from('.portfolio-box', {
+            scrollTrigger: {
+                trigger: '.portfolio',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            y: 100,
+            opacity: 0,
+            stagger: 0.2,
+            duration: 1
+        });
+
+        // Animate testimonial on scroll
+        gsap.from('.testimonial-box', {
+            scrollTrigger: {
+                trigger: '.testimonial',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            y: 100,
+            opacity: 0,
+            duration: 1
+        });
+
+        // Animate contact on scroll
+        gsap.from('.contact-info', {
+            scrollTrigger: {
+                trigger: '.contact',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            x: -100,
+            opacity: 0,
+            duration: 1
+        });
+
+        gsap.from('.contact-form', {
+            scrollTrigger: {
+                trigger: '.contact',
+                start: 'top 80%',
+                toggleActions: 'play none none none'
+            },
+            x: 100,
+            opacity: 0,
+            duration: 1
+        });
+
+        // Text animation with Anime.js
+        anime({
+            targets: '.hero-content h1',
+            translateY: [30, 0],
+            opacity: [0, 1],
+            duration: 1500,
+            easing: 'easeOutElastic(1, .8)',
+            delay: 500
+        });
+
+        // Animate service icons on hover
+        const serviceBoxes = document.querySelectorAll('.service-box');
+        serviceBoxes.forEach(box => {
+            box.addEventListener('mouseenter', () => {
+                anime({
+                    targets: box.querySelector('i'),
+                    rotateY: '180deg',
+                    duration: 800,
+                    easing: 'easeInOutQuad'
+                });
+            });
+            
+            box.addEventListener('mouseleave', () => {
+                anime({
+                    targets: box.querySelector('i'),
+                    rotateY: '0deg',
+                    duration: 800,
+                    easing: 'easeInOutQuad'
+                });
+            });
+        });
+    </script>
+
+    
+    <script>
+        class Pixel {
+            constructor(canvas, context, x, y, color, speed, delay) {
+                this.width = canvas.width;
+                this.height = canvas.height;
+                this.ctx = context;
+                this.x = x;
+                this.y = y;
+                this.color = color;
+                this.speed = this.getRandomValue(0.1, 0.9) * speed;
+                this.size = 0;
+                this.sizeStep = Math.random() * 0.4;
+                this.minSize = 0.5;
+                this.maxSizeInteger = 2;
+                this.maxSize = this.getRandomValue(this.minSize, this.maxSizeInteger);
+                this.delay = delay;
+                this.counter = 0;
+                this.counterStep = Math.random() * 4 + (this.width + this.height) * 0.01;
+                this.isIdle = false;
+                this.isReverse = false;
+                this.isShimmer = false;
+            }
+
+            getRandomValue(min, max) {
+                return Math.random() * (max - min) + min;
+            }
+
+            draw() {
+                const centerOffset = this.maxSizeInteger * 0.5 - this.size * 0.5;
+                this.ctx.fillStyle = this.color;
+                this.ctx.fillRect(this.x + centerOffset, this.y + centerOffset, this.size, this.size);
+            }
+
+            appear() {
+                this.isIdle = false;
+                if (this.counter <= this.delay) {
+                    this.counter += this.counterStep;
+                    return;
+                }
+                if (this.size >= this.maxSize) {
+                    this.isShimmer = true;
+                }
+                if (this.isShimmer) {
+                    this.shimmer();
+                } else {
+                    this.size += this.sizeStep;
+                }
+                this.draw();
+            }
+
+            disappear() {
+                this.isShimmer = false;
+                this.counter = 0;
+                if (this.size <= 0) {
+                    this.isIdle = true;
+                    return;
+                } else {
+                    this.size -= 0.1;
+                }
+                this.draw();
+            }
+
+            shimmer() {
+                if (this.size >= this.maxSize) {
+                    this.isReverse = true;
+                } else if (this.size <= this.minSize) {
+                    this.isReverse = false;
+                }
+                if (this.isReverse) {
+                    this.size -= this.speed;
+                } else {
+                    this.size += this.speed;
+                }
+            }
+        }
+
+        function getEffectiveSpeed(value, reducedMotion) {
+            const min = 0;
+            const max = 100;
+            const throttle = 0.001;
+            const parsed = parseInt(value, 10);
+
+            if (parsed <= min || reducedMotion) {
+                return min;
+            } else if (parsed >= max) {
+                return max * throttle;
+            } else {
+                return parsed * throttle;
+            }
+        }
+
+        const VARIANTS = {
+            purple: {
+                activeColor: '#a855f7',
+                gap: 6,
+                speed: 80,
+                colors: '#a855f7,#8b5cf6,#7c3aed',
+                noFocus: true
+            }
+        };
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('profileCard');
+            const canvas = document.getElementById('pixelCanvas');
+            const detailsBtn = document.getElementById('detailsBtn');
+            const closeBtn = document.getElementById('closeBtn');
+            const skillsPanel = document.getElementById('skillsPanel');
+            let pixels = [];
+            let animationFrame = null;
+            let timePrevious = performance.now();
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            // Use purple variant
+            const variant = 'purple';
+            const variantCfg = VARIANTS[variant] || VARIANTS.purple;
+            const finalGap = variantCfg.gap;
+            const finalSpeed = variantCfg.speed;
+            const finalColors = variantCfg.colors;
+
+            function initPixels() {
+                const rect = container.getBoundingClientRect();
+                const width = Math.floor(rect.width);
+                const height = Math.floor(rect.height);
+                const ctx = canvas.getContext('2d');
+
+                canvas.width = width;
+                canvas.height = height;
+                canvas.style.width = `${width}px`;
+                canvas.style.height = `${height}px`;
+
+                const colorsArray = finalColors.split(',');
+                const pxs = [];
+                for (let x = 0; x < width; x += parseInt(finalGap, 10)) {
+                    for (let y = 0; y < height; y += parseInt(finalGap, 10)) {
+                        const color = colorsArray[Math.floor(Math.random() * colorsArray.length)];
+
+                        const dx = x - width / 2;
+                        const dy = y - height / 2;
+                        const distance = Math.sqrt(dx * dx + dy * dy);
+                        const delay = reducedMotion ? 0 : distance;
+
+                        pxs.push(new Pixel(canvas, ctx, x, y, color, getEffectiveSpeed(finalSpeed, reducedMotion), delay));
+                    }
+                }
+                pixels = pxs;
+            }
+
+            function doAnimate(fnName) {
+                animationFrame = requestAnimationFrame(() => doAnimate(fnName));
+                const timeNow = performance.now();
+                const timePassed = timeNow - timePrevious;
+                const timeInterval = 1000 / 60;
+
+                if (timePassed < timeInterval) return;
+                timePrevious = timeNow - (timePassed % timeInterval);
+
+                const ctx = canvas.getContext('2d');
+                if (!ctx || !canvas) return;
+
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+                let allIdle = true;
+                for (let i = 0; i < pixels.length; i++) {
+                    const pixel = pixels[i];
+                    pixel[fnName]();
+                    if (!pixel.isIdle) {
+                        allIdle = false;
+                    }
+                }
+                if (allIdle) {
+                    cancelAnimationFrame(animationFrame);
+                }
+            }
+
+            function handleAnimation(name) {
+                cancelAnimationFrame(animationFrame);
+                animationFrame = requestAnimationFrame(() => doAnimate(name));
+            }
+
+            function onMouseEnter() {
+                handleAnimation('appear');
+            }
+
+            function onMouseLeave() {
+                handleAnimation('disappear');
+            }
+
+            // Toggle skills panel
+            detailsBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                container.classList.add('show-skills');
+                // Animate skill bars
+                setTimeout(() => {
+                    document.querySelectorAll('.skill-progress').forEach(progress => {
+                        progress.style.width = progress.getAttribute('data-width');
+                    });
+                }, 300);
+            });
+
+            closeBtn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                container.classList.remove('show-skills');
+            });
+
+            // Initialize
+            initPixels();
+
+            // Add event listeners
+            container.addEventListener('mouseenter', onMouseEnter);
+            container.addEventListener('mouseleave', onMouseLeave);
+
+            // Handle resize
+            const resizeObserver = new ResizeObserver(() => {
+                initPixels();
+            });
+            resizeObserver.observe(container);
+        });
+    </script>
+    
+</body>
+</html>
